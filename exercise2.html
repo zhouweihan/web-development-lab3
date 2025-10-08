@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigator Object Demo</title>
+</head>
+<body>
+<h1>Browser Information</h1>
+<div id="browser-info"></div>
+
+<script>
+    const browserInfo = document.getElementById('browser-info');
+
+    // Display various navigator properties
+    browserInfo.innerHTML = `
+            <p><strong>Browser Name:</strong> ${navigator.appName}</p>
+            <p><strong>Browser Version:</strong> ${navigator.appVersion}</p>
+            <p><strong>Platform:</strong> ${navigator.platform}</p>
+            <p><strong>User Agent:</strong> ${navigator.userAgent}</p>
+            <p><strong>Language:</strong> ${navigator.language}</p>
+            <p><strong>Online Status:</strong> ${navigator.onLine ? 'Online' : 'Offline'}</p>
+            <p><strong>Cookies Enabled:</strong> ${navigator.cookieEnabled ? 'Yes' : 'No'}</p>
+            <p><strong>Java Enabled:</strong> ${navigator.javaEnabled() ? 'Yes' : 'No'}</p>
+        `;
+</script>
+</body>
+</html>

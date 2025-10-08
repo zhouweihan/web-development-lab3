@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Integer Generator</title>
+</head>
+<body>
+<h1>Random Number Generator</h1>
+<div id="random-number"></div>
+
+<script src="randominteger.js"></script>
+<script>
+    const randomNumberDiv = document.getElementById('random-number');
+    const randomNum = randomInt();
+    randomNumberDiv.innerHTML = `<p>Random number between 1-100: <strong>${randomNum}</strong></p>`;
+</script>
+</body>
+</html>
